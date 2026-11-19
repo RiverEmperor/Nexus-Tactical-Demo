@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-12T08:55:13+00:00",
+  "updatedAt": "2026-11-19T08:57:52+00:00",
   "source": "SOS Fanta",
   "sourceUrl": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
   "teams": {
@@ -63,6 +63,10 @@
           "probability": 5
         },
         {
+          "name": "Bellanova",
+          "probability": 5
+        },
+        {
           "name": "Obric",
           "probability": 5
         },
@@ -72,6 +76,10 @@
         },
         {
           "name": "Samardzic",
+          "probability": 5
+        },
+        {
+          "name": "Raspadori",
           "probability": 5
         },
         {
@@ -130,21 +138,21 @@
           "probability": 51
         },
         {
-          "name": "Cambiaghi",
+          "name": "Mbangula",
           "probability": 51
         }
       ],
       "bench": [
-        {
-          "name": "Mbangula",
-          "probability": 49
-        },
         {
           "name": "Piccoli",
           "probability": 49
         },
         {
           "name": "Bernardeschi",
+          "probability": 49
+        },
+        {
+          "name": "Cambiaghi",
           "probability": 49
         },
         {
@@ -241,10 +249,6 @@
       ],
       "bench": [
         {
-          "name": "Kevin Carlos",
-          "probability": 40
-        },
-        {
           "name": "Massolin",
           "probability": 49
         },
@@ -253,11 +257,15 @@
           "probability": 40
         },
         {
+          "name": "Nzola",
+          "probability": 40
+        },
+        {
           "name": "Radunovic",
           "probability": 5
         },
         {
-          "name": "Sherri",
+          "name": "Aurelio",
           "probability": 5
         },
         {
@@ -273,11 +281,23 @@
           "probability": 5
         },
         {
+          "name": "Fadera",
+          "probability": 5
+        },
+        {
           "name": "Gagliardini",
           "probability": 5
         },
         {
           "name": "Liteta",
+          "probability": 5
+        },
+        {
+          "name": "Kevin Carlos",
+          "probability": 5
+        },
+        {
+          "name": "Trepy",
           "probability": 5
         }
       ]
@@ -417,8 +437,8 @@
           "probability": 55
         },
         {
-          "name": "Njie",
-          "probability": 95
+          "name": "Gnonto",
+          "probability": 55
         },
         {
           "name": "Pellegrino M.",
@@ -453,10 +473,6 @@
         {
           "name": "Beto",
           "probability": 5
-        },
-        {
-          "name": "Gnonto",
-          "probability": 5
         }
       ]
     },
@@ -470,19 +486,19 @@
           "probability": 95
         },
         {
-          "name": "Oyono A.",
+          "name": "Tchato",
           "probability": 95
         },
         {
           "name": "Cittadini",
-          "probability": 95
+          "probability": 51
         },
         {
           "name": "Monterisi",
           "probability": 95
         },
         {
-          "name": "Tchato",
+          "name": "Oyono A.",
           "probability": 95
         },
         {
@@ -491,7 +507,7 @@
         },
         {
           "name": "Masini",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Ghedjemis",
@@ -512,7 +528,15 @@
       ],
       "bench": [
         {
+          "name": "Cichella",
+          "probability": 40
+        },
+        {
           "name": "Bobcek",
+          "probability": 49
+        },
+        {
+          "name": "Calvani",
           "probability": 49
         },
         {
@@ -584,7 +608,7 @@
         },
         {
           "name": "Wiafe",
-          "probability": 55
+          "probability": 51
         },
         {
           "name": "Ellertsson",
@@ -663,6 +687,10 @@
         {
           "name": "Havel",
           "probability": 5
+        },
+        {
+          "name": "Robinho Junior",
+          "probability": 5
         }
       ]
     },
@@ -676,7 +704,7 @@
           "probability": 60
         },
         {
-          "name": "Akanji",
+          "name": "Bisseck",
           "probability": 95
         },
         {
@@ -685,7 +713,7 @@
         },
         {
           "name": "Carlos Augusto",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Spence",
@@ -700,7 +728,7 @@
           "probability": 95
         },
         {
-          "name": "Zielinski",
+          "name": "Sucic P.",
           "probability": 55
         },
         {
@@ -712,8 +740,8 @@
           "probability": 95
         },
         {
-          "name": "Martinez L.",
-          "probability": 95
+          "name": "Thuram",
+          "probability": 60
         }
       ],
       "bench": [
@@ -722,16 +750,16 @@
           "probability": 45
         },
         {
-          "name": "Bisseck",
-          "probability": 49
-        },
-        {
           "name": "Provedel",
           "probability": 40
         },
         {
           "name": "Diouf",
           "probability": 45
+        },
+        {
+          "name": "Martinez L.",
+          "probability": 40
         },
         {
           "name": "Di Gennaro",
@@ -750,7 +778,11 @@
           "probability": 5
         },
         {
-          "name": "Sucic P.",
+          "name": "Luis Henrique",
+          "probability": 5
+        },
+        {
+          "name": "Zielinski",
           "probability": 5
         }
       ]
@@ -765,7 +797,7 @@
           "probability": 95
         },
         {
-          "name": "Celik",
+          "name": "Gatti",
           "probability": 95
         },
         {
@@ -815,10 +847,6 @@
           "probability": 40
         },
         {
-          "name": "Conceicao",
-          "probability": 5
-        },
-        {
           "name": "Neto",
           "probability": 5
         },
@@ -827,11 +855,11 @@
           "probability": 5
         },
         {
-          "name": "Gatti",
+          "name": "Rugani",
           "probability": 5
         },
         {
-          "name": "Rugani",
+          "name": "Conceicao",
           "probability": 5
         },
         {
@@ -871,11 +899,11 @@
         },
         {
           "name": "Pedraza",
-          "probability": 60
+          "probability": 95
         },
         {
           "name": "Frattesi",
-          "probability": 95
+          "probability": 51
         },
         {
           "name": "Belahyane",
@@ -904,12 +932,12 @@
           "probability": 40
         },
         {
-          "name": "Pellegrini Lu.",
+          "name": "Cancellieri",
           "probability": 40
         },
         {
-          "name": "Cancellieri",
-          "probability": 40
+          "name": "Dele-Bashiru",
+          "probability": 49
         },
         {
           "name": "Motta",
@@ -924,7 +952,7 @@
           "probability": 5
         },
         {
-          "name": "Marusic",
+          "name": "Pellegrini Lu.",
           "probability": 5
         },
         {
@@ -932,7 +960,7 @@
           "probability": 5
         },
         {
-          "name": "Dele-Bashiru",
+          "name": "Gudmundsson A.",
           "probability": 5
         },
         {
@@ -1053,7 +1081,7 @@
       "starters": [
         {
           "name": "Maignan",
-          "probability": 95
+          "probability": 70
         },
         {
           "name": "Gila",
@@ -1107,7 +1135,7 @@
         },
         {
           "name": "Torriani",
-          "probability": 5
+          "probability": 30
         },
         {
           "name": "Bartesaghi",
@@ -1169,7 +1197,7 @@
           "probability": 95
         },
         {
-          "name": "Robinson J.",
+          "name": "Zeballos",
           "probability": 60
         },
         {
@@ -1187,16 +1215,16 @@
           "probability": 49
         },
         {
-          "name": "Zeballos",
-          "probability": 40
-        },
-        {
           "name": "Ngonge",
           "probability": 40
         },
         {
           "name": "Colombo L.",
           "probability": 49
+        },
+        {
+          "name": "Cutrone",
+          "probability": 40
         },
         {
           "name": "Strajnar",
@@ -1240,10 +1268,6 @@
         },
         {
           "name": "Mout",
-          "probability": 5
-        },
-        {
-          "name": "Cutrone",
           "probability": 5
         }
       ]
@@ -1316,7 +1340,15 @@
           "probability": 5
         },
         {
+          "name": "Favasuli",
+          "probability": 5
+        },
+        {
           "name": "Marianucci",
+          "probability": 5
+        },
+        {
+          "name": "Spinazzola",
           "probability": 5
         },
         {
@@ -1325,6 +1357,10 @@
         },
         {
           "name": "Lucca",
+          "probability": 5
+        },
+        {
+          "name": "Neres",
           "probability": 5
         }
       ]
@@ -1347,7 +1383,7 @@
           "probability": 95
         },
         {
-          "name": "Diego Carlos",
+          "name": "Carboni F.",
           "probability": 95
         },
         {
@@ -1397,10 +1433,6 @@
           "probability": 5
         },
         {
-          "name": "Carboni F.",
-          "probability": 5
-        },
-        {
           "name": "Almqvist",
           "probability": 5
         },
@@ -1432,15 +1464,15 @@
       "matchDate": "21/11/2026 18:00",
       "starters": [
         {
-          "name": "Gollini",
-          "probability": 95
+          "name": "Svilar",
+          "probability": 60
         },
         {
-          "name": "Balerdi",
-          "probability": 55
+          "name": "Mancini",
+          "probability": 51
         },
         {
-          "name": "N'Dicka",
+          "name": "Ndicka",
           "probability": 95
         },
         {
@@ -1465,11 +1497,11 @@
         },
         {
           "name": "Soulè",
-          "probability": 95
+          "probability": 51
         },
         {
-          "name": "Mora",
-          "probability": 60
+          "name": "Dybala",
+          "probability": 51
         },
         {
           "name": "Malen",
@@ -1482,12 +1514,16 @@
           "probability": 49
         },
         {
-          "name": "Ghilardi",
-          "probability": 45
+          "name": "Gollini",
+          "probability": 40
         },
         {
-          "name": "Pisilli",
-          "probability": 40
+          "name": "Mora",
+          "probability": 49
+        },
+        {
+          "name": "Balerdi",
+          "probability": 49
         },
         {
           "name": "De Marzi",
@@ -1498,11 +1534,11 @@
           "probability": 5
         },
         {
-          "name": "Koulierakis",
+          "name": "Ghilardi",
           "probability": 5
         },
         {
-          "name": "Mancini",
+          "name": "Koulierakis",
           "probability": 5
         },
         {
@@ -1510,11 +1546,11 @@
           "probability": 5
         },
         {
-          "name": "Castro S.",
+          "name": "Pisilli",
           "probability": 5
         },
         {
-          "name": "Dybala",
+          "name": "Castro S.",
           "probability": 5
         }
       ]
@@ -1546,7 +1582,7 @@
         },
         {
           "name": "Bakola",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Matic",
@@ -1554,7 +1590,7 @@
         },
         {
           "name": "Thorstvedt",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Esposito Se.",
@@ -1562,7 +1598,7 @@
         },
         {
           "name": "Bowie",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Laurientè",
@@ -1571,16 +1607,16 @@
       ],
       "bench": [
         {
-          "name": "Adzic",
-          "probability": 49
-        },
-        {
           "name": "Van Der Brempt",
           "probability": 49
         },
         {
           "name": "Caleta-Car",
           "probability": 49
+        },
+        {
+          "name": "Dominguez B.",
+          "probability": 40
         },
         {
           "name": "Satalino",
@@ -1604,10 +1640,6 @@
         },
         {
           "name": "Walukiewicz",
-          "probability": 5
-        },
-        {
-          "name": "Dominguez B.",
           "probability": 5
         },
         {
@@ -1658,8 +1690,8 @@
           "probability": 95
         },
         {
-          "name": "Vlasic",
-          "probability": 95
+          "name": "Oristanio",
+          "probability": 51
         },
         {
           "name": "Adams C.",
@@ -1680,6 +1712,10 @@
           "probability": 49
         },
         {
+          "name": "Casadei",
+          "probability": 49
+        },
+        {
           "name": "Mascardi",
           "probability": 5
         },
@@ -1696,15 +1732,19 @@
           "probability": 5
         },
         {
+          "name": "Fortini",
+          "probability": 5
+        },
+        {
           "name": "Patterson",
           "probability": 5
         },
         {
-          "name": "Aboukhlal",
+          "name": "Rodriguez R.",
           "probability": 5
         },
         {
-          "name": "Casadei",
+          "name": "Aboukhlal",
           "probability": 5
         },
         {
@@ -1713,10 +1753,6 @@
         },
         {
           "name": "Ilkhan",
-          "probability": 5
-        },
-        {
-          "name": "Oristanio",
           "probability": 5
         },
         {
@@ -1794,14 +1830,6 @@
         },
         {
           "name": "Arizala",
-          "probability": 5
-        },
-        {
-          "name": "Bertola",
-          "probability": 5
-        },
-        {
-          "name": "Ebosse",
           "probability": 5
         },
         {
