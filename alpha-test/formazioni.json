@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T01:20:47+00:00",
+  "updatedAt": "2026-12-17T14:58:12+00:00",
   "source": "SOS Fanta",
   "sourceUrl": "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/",
   "teams": {
     "Atalanta": {
       "module": "4-2-3-1",
-      "opponent": "Genoa",
-      "matchDate": "14/12/2026 18:30",
+      "opponent": "Napoli",
+      "matchDate": "20/12/2026 20:45",
       "starters": [
         {
           "name": "Sportiello",
@@ -26,15 +26,15 @@
         },
         {
           "name": "Zappacosta",
-          "probability": 95
-        },
-        {
-          "name": "Ederson D.S.",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Pasalic",
-          "probability": 95
+          "probability": 51
+        },
+        {
+          "name": "Ederson D.S.",
+          "probability": 51
         },
         {
           "name": "Elmas",
@@ -45,7 +45,7 @@
           "probability": 95
         },
         {
-          "name": "Rowe",
+          "name": "Zalewski",
           "probability": 51
         },
         {
@@ -55,15 +55,23 @@
       ],
       "bench": [
         {
-          "name": "Zalewski",
+          "name": "Kessiè",
           "probability": 49
         },
         {
-          "name": "Sonzogni",
-          "probability": 5
+          "name": "Rowe",
+          "probability": 49
         },
         {
           "name": "Bernasconi",
+          "probability": 40
+        },
+        {
+          "name": "Pompei",
+          "probability": 5
+        },
+        {
+          "name": "Sonzogni",
           "probability": 5
         },
         {
@@ -87,6 +95,10 @@
           "probability": 5
         },
         {
+          "name": "Raspadori",
+          "probability": 5
+        },
+        {
           "name": "Scamacca",
           "probability": 5
         },
@@ -98,8 +110,8 @@
     },
     "Bologna": {
       "module": "3-4-3",
-      "opponent": "Como",
-      "matchDate": "12/12/2026 20:45",
+      "opponent": "Fiorentina",
+      "matchDate": "20/12/2026 12:30",
       "starters": [
         {
           "name": "Skorupski",
@@ -122,24 +134,24 @@
           "probability": 95
         },
         {
-          "name": "Pobega",
+          "name": "Moro N.",
           "probability": 95
         },
         {
-          "name": "Ferguson",
-          "probability": 95
+          "name": "Libra",
+          "probability": 51
         },
         {
           "name": "Miranda J.",
-          "probability": 95
+          "probability": 51
         },
         {
-          "name": "Orsolini",
-          "probability": 55
+          "name": "Bernardeschi",
+          "probability": 51
         },
         {
           "name": "Odgaard",
-          "probability": 51
+          "probability": 55
         },
         {
           "name": "Cambiaghi",
@@ -149,18 +161,26 @@
       "bench": [
         {
           "name": "Piccoli",
-          "probability": 49
-        },
-        {
-          "name": "Bernardeschi",
           "probability": 45
         },
         {
-          "name": "Pessina Mas.",
-          "probability": 5
+          "name": "El Azzouzi O.",
+          "probability": 49
         },
         {
           "name": "Alhassane",
+          "probability": 49
+        },
+        {
+          "name": "Mbangula",
+          "probability": 49
+        },
+        {
+          "name": "Happonen",
+          "probability": 5
+        },
+        {
+          "name": "Pessina Mas.",
           "probability": 5
         },
         {
@@ -176,23 +196,11 @@
           "probability": 5
         },
         {
+          "name": "Vitik",
+          "probability": 5
+        },
+        {
           "name": "Amondarain",
-          "probability": 5
-        },
-        {
-          "name": "El Azzouzi O.",
-          "probability": 5
-        },
-        {
-          "name": "Libra",
-          "probability": 5
-        },
-        {
-          "name": "Mbangula",
-          "probability": 5
-        },
-        {
-          "name": "Moro N.",
           "probability": 5
         },
         {
@@ -203,8 +211,8 @@
     },
     "Cagliari": {
       "module": "4-3-2-1",
-      "opponent": "Venezia",
-      "matchDate": "12/12/2026 15:00",
+      "opponent": "Torino",
+      "matchDate": "20/12/2026 15:00",
       "starters": [
         {
           "name": "Caprile",
@@ -212,7 +220,11 @@
         },
         {
           "name": "Zè Pedro",
-          "probability": 60
+          "probability": 95
+        },
+        {
+          "name": "Deiola",
+          "probability": 95
         },
         {
           "name": "Rodriguez Ju.",
@@ -221,10 +233,6 @@
         {
           "name": "Obert",
           "probability": 95
-        },
-        {
-          "name": "Grandu",
-          "probability": 55
         },
         {
           "name": "Romano",
@@ -239,8 +247,8 @@
           "probability": 95
         },
         {
-          "name": "Fazzini",
-          "probability": 95
+          "name": "Grandu",
+          "probability": 51
         },
         {
           "name": "Maldini",
@@ -257,12 +265,12 @@
           "probability": 49
         },
         {
-          "name": "Idrissi R.",
-          "probability": 45
+          "name": "Fazzini",
+          "probability": 49
         },
         {
-          "name": "Sugawara",
-          "probability": 40
+          "name": "Fadera",
+          "probability": 5
         },
         {
           "name": "Radunovic",
@@ -277,11 +285,15 @@
           "probability": 5
         },
         {
-          "name": "Ciervo",
+          "name": "Idrissi R.",
           "probability": 5
         },
         {
-          "name": "Fadera",
+          "name": "Sugawara",
+          "probability": 5
+        },
+        {
+          "name": "Ciervo",
           "probability": 5
         },
         {
@@ -300,40 +312,40 @@
     },
     "Como": {
       "module": "4-2-3-1",
-      "opponent": "Bologna",
-      "matchDate": "12/12/2026 20:45",
+      "opponent": "Milan",
+      "matchDate": "19/12/2026 18:00",
       "starters": [
         {
           "name": "Butez",
-          "probability": 95
-        },
-        {
-          "name": "Couto",
           "probability": 60
         },
         {
           "name": "Chalobah T.",
-          "probability": 55
+          "probability": 95
+        },
+        {
+          "name": "Kempf",
+          "probability": 51
         },
         {
           "name": "Ramon",
           "probability": 95
         },
         {
-          "name": "Kaiki",
+          "name": "Valle",
           "probability": 51
+        },
+        {
+          "name": "Da Cunha",
+          "probability": 95
         },
         {
           "name": "Perrone",
           "probability": 95
         },
         {
-          "name": "Ricci S.",
+          "name": "Diao",
           "probability": 51
-        },
-        {
-          "name": "Da Cunha",
-          "probability": 95
         },
         {
           "name": "Paz N.",
@@ -350,28 +362,24 @@
       ],
       "bench": [
         {
-          "name": "Kempf",
-          "probability": 45
+          "name": "Couto",
+          "probability": 49
         },
         {
-          "name": "Smolcic I.",
-          "probability": 40
+          "name": "Kaiki",
+          "probability": 49
         },
         {
           "name": "Caqueret",
           "probability": 49
         },
         {
-          "name": "Diao",
-          "probability": 49
-        },
-        {
-          "name": "Valle",
+          "name": "Ricci S.",
           "probability": 49
         },
         {
           "name": "Sanchez Ro.",
-          "probability": 5
+          "probability": 40
         },
         {
           "name": "Vigorito",
@@ -386,7 +394,7 @@
           "probability": 5
         },
         {
-          "name": "Addai",
+          "name": "Smolcic I.",
           "probability": 5
         },
         {
@@ -396,13 +404,17 @@
         {
           "name": "Liberali",
           "probability": 5
+        },
+        {
+          "name": "Milla",
+          "probability": 5
         }
       ]
     },
     "Fiorentina": {
-      "module": "4-3-3",
-      "opponent": "Parma",
-      "matchDate": "13/12/2026 18:00",
+      "module": "4-3-2-1",
+      "opponent": "Bologna",
+      "matchDate": "20/12/2026 12:30",
       "starters": [
         {
           "name": "De Gea",
@@ -422,7 +434,7 @@
         },
         {
           "name": "Joao Mario",
-          "probability": 95
+          "probability": 51
         },
         {
           "name": "Ndour",
@@ -433,23 +445,31 @@
           "probability": 95
         },
         {
-          "name": "Brescianini",
-          "probability": 95
+          "name": "Atta",
+          "probability": 55
         },
         {
           "name": "Mastantuono",
           "probability": 95
         },
         {
-          "name": "Pellegrino M.",
-          "probability": 95
-        },
-        {
           "name": "Goncalves P.",
           "probability": 51
+        },
+        {
+          "name": "Pellegrino M.",
+          "probability": 95
         }
       ],
       "bench": [
+        {
+          "name": "Viery",
+          "probability": 49
+        },
+        {
+          "name": "Brescianini",
+          "probability": 45
+        },
         {
           "name": "Njie",
           "probability": 49
@@ -467,14 +487,6 @@
           "probability": 5
         },
         {
-          "name": "Atta",
-          "probability": 5
-        },
-        {
-          "name": "Fagioli",
-          "probability": 5
-        },
-        {
           "name": "Beto",
           "probability": 5
         },
@@ -486,8 +498,8 @@
     },
     "Frosinone": {
       "module": "4-2-3-1",
-      "opponent": "Udinese",
-      "matchDate": "11/12/2026 20:45",
+      "opponent": "Lazio",
+      "matchDate": "18/12/2026 18:30",
       "starters": [
         {
           "name": "Palmisani",
@@ -499,15 +511,15 @@
         },
         {
           "name": "Cittadini",
-          "probability": 51
+          "probability": 95
         },
         {
-          "name": "Monterisi",
-          "probability": 51
+          "name": "Calvani",
+          "probability": 60
         },
         {
           "name": "Bracaglia",
-          "probability": 60
+          "probability": 95
         },
         {
           "name": "Calò",
@@ -515,7 +527,7 @@
         },
         {
           "name": "Masini",
-          "probability": 60
+          "probability": 95
         },
         {
           "name": "Ghedjemis",
@@ -527,29 +539,25 @@
         },
         {
           "name": "Zerbin",
-          "probability": 95
+          "probability": 51
         },
         {
-          "name": "Bobcek",
+          "name": "Raimondo",
           "probability": 51
         }
       ],
       "bench": [
         {
-          "name": "Cichella",
-          "probability": 40
-        },
-        {
-          "name": "Raimondo",
+          "name": "Kvernadze",
           "probability": 49
         },
         {
-          "name": "Terzic",
-          "probability": 40
+          "name": "Bobcek",
+          "probability": 49
         },
         {
-          "name": "Calvani",
-          "probability": 49
+          "name": "Omar Fayed",
+          "probability": 40
         },
         {
           "name": "Desplanches",
@@ -568,11 +576,19 @@
           "probability": 5
         },
         {
-          "name": "Omar Fayed",
+          "name": "Tchato",
           "probability": 5
         },
         {
-          "name": "Tchato",
+          "name": "Terzic",
+          "probability": 5
+        },
+        {
+          "name": "Cichella",
+          "probability": 5
+        },
+        {
+          "name": "El Azzouzi A.",
           "probability": 5
         },
         {
@@ -591,8 +607,8 @@
     },
     "Genoa": {
       "module": "3-4-2-1",
-      "opponent": "Atalanta",
-      "matchDate": "14/12/2026 18:30",
+      "opponent": "Udinese",
+      "matchDate": "20/12/2026 18:00",
       "starters": [
         {
           "name": "Bijlow",
@@ -628,7 +644,7 @@
         },
         {
           "name": "Messias",
-          "probability": 55
+          "probability": 95
         },
         {
           "name": "Traorè Hj.",
@@ -645,11 +661,7 @@
           "probability": 49
         },
         {
-          "name": "Wiafe",
-          "probability": 45
-        },
-        {
-          "name": "Vitinha O.",
+          "name": "Baldanzi",
           "probability": 45
         },
         {
@@ -662,6 +674,10 @@
         },
         {
           "name": "Drameh",
+          "probability": 5
+        },
+        {
+          "name": "Otoa",
           "probability": 5
         },
         {
@@ -685,22 +701,34 @@
           "probability": 5
         },
         {
+          "name": "Wiafe",
+          "probability": 5
+        },
+        {
           "name": "Havel",
           "probability": 5
         },
         {
-          "name": "Robinho Junior",
+          "name": "Vitinha O.",
           "probability": 5
         }
       ]
     },
     "Inter": {
       "module": "3-5-2",
-      "opponent": "Torino",
-      "matchDate": "13/12/2026 15:00",
+      "opponent": "Lecce",
+      "matchDate": "18/12/2026 20:45",
       "starters": [
         {
           "name": "Martinez Jo.",
+          "probability": 55
+        },
+        {
+          "name": "Pavard",
+          "probability": 51
+        },
+        {
+          "name": "Stones",
           "probability": 51
         },
         {
@@ -708,16 +736,8 @@
           "probability": 95
         },
         {
-          "name": "Stones",
-          "probability": 51
-        },
-        {
-          "name": "Bisseck",
-          "probability": 51
-        },
-        {
           "name": "Spence",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Barella",
@@ -737,7 +757,7 @@
         },
         {
           "name": "Esposito F.P.",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Martinez L.",
@@ -746,19 +766,23 @@
       ],
       "bench": [
         {
-          "name": "Pavard",
+          "name": "Bastoni",
           "probability": 49
         },
         {
-          "name": "Diouf",
+          "name": "Bisseck",
           "probability": 49
         },
         {
           "name": "Provedel",
-          "probability": 49
+          "probability": 45
         },
         {
-          "name": "Jones C.",
+          "name": "Thuram",
+          "probability": 40
+        },
+        {
+          "name": "Stankovic A.",
           "probability": 49
         },
         {
@@ -766,11 +790,11 @@
           "probability": 5
         },
         {
-          "name": "Luis Henrique",
+          "name": "Jones C.",
           "probability": 5
         },
         {
-          "name": "Stankovic A.",
+          "name": "Luis Henrique",
           "probability": 5
         },
         {
@@ -781,8 +805,8 @@
     },
     "Juventus": {
       "module": "3-4-2-1",
-      "opponent": "Monza",
-      "matchDate": "14/12/2026 20:45",
+      "opponent": "Roma",
+      "matchDate": "19/12/2026 20:45",
       "starters": [
         {
           "name": "Vicario",
@@ -797,8 +821,8 @@
           "probability": 95
         },
         {
-          "name": "Kelly L.",
-          "probability": 51
+          "name": "Lucumì",
+          "probability": 55
         },
         {
           "name": "Celik",
@@ -818,11 +842,11 @@
         },
         {
           "name": "Alajbegovic",
-          "probability": 60
+          "probability": 51
         },
         {
-          "name": "Conceicao",
-          "probability": 60
+          "name": "Kolo Muani",
+          "probability": 51
         },
         {
           "name": "Woltemade",
@@ -831,23 +855,31 @@
       ],
       "bench": [
         {
-          "name": "Lucumì",
+          "name": "Conceicao",
           "probability": 49
         },
         {
-          "name": "Boga",
-          "probability": 40
-        },
-        {
-          "name": "Gonzalez N.",
-          "probability": 40
-        },
-        {
-          "name": "Neto",
-          "probability": 5
+          "name": "Kelly L.",
+          "probability": 45
         },
         {
           "name": "Gatti",
+          "probability": 5
+        },
+        {
+          "name": "Zhegrova",
+          "probability": 5
+        },
+        {
+          "name": "Sarr P.",
+          "probability": 5
+        },
+        {
+          "name": "Yildiz",
+          "probability": 5
+        },
+        {
+          "name": "Neto",
           "probability": 5
         },
         {
@@ -859,11 +891,11 @@
           "probability": 5
         },
         {
-          "name": "Sarr P.",
+          "name": "Gonzalez N.",
           "probability": 5
         },
         {
-          "name": "Zhegrova",
+          "name": "Boga",
           "probability": 5
         },
         {
@@ -874,8 +906,8 @@
     },
     "Lazio": {
       "module": "4-3-3",
-      "opponent": "Roma",
-      "matchDate": "13/12/2026 12:30",
+      "opponent": "Frosinone",
+      "matchDate": "18/12/2026 18:30",
       "starters": [
         {
           "name": "Mandas",
@@ -887,7 +919,7 @@
         },
         {
           "name": "Doekhi",
-          "probability": 55
+          "probability": 51
         },
         {
           "name": "Provstgaard",
@@ -907,7 +939,7 @@
         },
         {
           "name": "Taylor K.",
-          "probability": 95
+          "probability": 51
         },
         {
           "name": "Isaksen",
@@ -919,17 +951,25 @@
         },
         {
           "name": "Zaccagni",
-          "probability": 95
+          "probability": 60
         }
       ],
       "bench": [
         {
-          "name": "Pedraza",
+          "name": "Leite",
           "probability": 49
         },
         {
-          "name": "Leite",
-          "probability": 45
+          "name": "Pellegrini Lu.",
+          "probability": 49
+        },
+        {
+          "name": "Rovella",
+          "probability": 49
+        },
+        {
+          "name": "Pinamonti",
+          "probability": 40
         },
         {
           "name": "Motta",
@@ -944,7 +984,7 @@
           "probability": 5
         },
         {
-          "name": "Pellegrini Lu.",
+          "name": "Marusic",
           "probability": 5
         },
         {
@@ -956,27 +996,23 @@
           "probability": 5
         },
         {
+          "name": "Dele-Bashiru",
+          "probability": 5
+        },
+        {
           "name": "Gudmundsson A.",
           "probability": 5
         },
         {
           "name": "Przyborek",
           "probability": 5
-        },
-        {
-          "name": "Rovella",
-          "probability": 5
-        },
-        {
-          "name": "Pinamonti",
-          "probability": 5
         }
       ]
     },
     "Lecce": {
       "module": "4-3-3",
-      "opponent": "Sassuolo",
-      "matchDate": "12/12/2026 18:00",
+      "opponent": "Inter",
+      "matchDate": "18/12/2026 20:45",
       "starters": [
         {
           "name": "Falcone",
@@ -988,11 +1024,11 @@
         },
         {
           "name": "Siebert",
-          "probability": 95
+          "probability": 51
         },
         {
           "name": "Tiago Gabriel",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Gallo",
@@ -1025,16 +1061,16 @@
       ],
       "bench": [
         {
-          "name": "Stulic",
-          "probability": 45
+          "name": "Gaspar K.",
+          "probability": 49
         },
         {
           "name": "Fatah",
           "probability": 49
         },
         {
-          "name": "Jean",
-          "probability": 49
+          "name": "Stulic",
+          "probability": 45
         },
         {
           "name": "Bleve",
@@ -1042,6 +1078,10 @@
         },
         {
           "name": "Dembelè A.",
+          "probability": 5
+        },
+        {
+          "name": "Jean",
           "probability": 5
         },
         {
@@ -1064,28 +1104,28 @@
     },
     "Milan": {
       "module": "3-4-2-1",
-      "opponent": "Napoli",
-      "matchDate": "13/12/2026 20:45",
+      "opponent": "Como",
+      "matchDate": "19/12/2026 18:00",
       "starters": [
         {
           "name": "Maignan",
           "probability": 95
         },
         {
-          "name": "Tomori",
-          "probability": 51
+          "name": "Gila",
+          "probability": 95
         },
         {
           "name": "De Winter",
           "probability": 95
         },
         {
-          "name": "Diawara S.",
+          "name": "Pavlovic",
           "probability": 95
         },
         {
-          "name": "Moreira",
-          "probability": 95
+          "name": "Tomori",
+          "probability": 55
         },
         {
           "name": "Musah",
@@ -1096,12 +1136,12 @@
           "probability": 95
         },
         {
-          "name": "Bartesaghi",
+          "name": "Moreira",
           "probability": 95
         },
         {
-          "name": "Cissè A.",
-          "probability": 55
+          "name": "Hutchinson",
+          "probability": 60
         },
         {
           "name": "Pulisic",
@@ -1114,23 +1154,19 @@
       ],
       "bench": [
         {
-          "name": "Pavlovic",
-          "probability": 49
+          "name": "Cissè A.",
+          "probability": 40
         },
         {
-          "name": "Jashari",
+          "name": "Bartesaghi",
           "probability": 45
-        },
-        {
-          "name": "Camarda",
-          "probability": 5
         },
         {
           "name": "Torriani",
           "probability": 5
         },
         {
-          "name": "Estupinan",
+          "name": "Diawara S.",
           "probability": 5
         },
         {
@@ -1142,19 +1178,27 @@
           "probability": 5
         },
         {
-          "name": "Hutchinson",
+          "name": "Jashari",
+          "probability": 5
+        },
+        {
+          "name": "Loftus-Cheek",
+          "probability": 5
+        },
+        {
+          "name": "Camarda",
           "probability": 5
         }
       ]
     },
     "Monza": {
       "module": "3-4-2-1",
-      "opponent": "Juventus",
-      "matchDate": "14/12/2026 20:45",
+      "opponent": "Venezia",
+      "matchDate": "20/12/2026 15:00",
       "starters": [
         {
           "name": "Thiam",
-          "probability": 55
+          "probability": 60
         },
         {
           "name": "Kouadio",
@@ -1165,7 +1209,7 @@
           "probability": 95
         },
         {
-          "name": "Lucchesi",
+          "name": "Carboni A.",
           "probability": 95
         },
         {
@@ -1186,36 +1230,48 @@
         },
         {
           "name": "Mota",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Robinson J.",
-          "probability": 95
+          "probability": 60
         },
         {
           "name": "Varela G.",
-          "probability": 51
+          "probability": 95
         }
       ],
       "bench": [
         {
           "name": "Tornqvist",
-          "probability": 45
+          "probability": 40
+        },
+        {
+          "name": "Zeballos",
+          "probability": 40
         },
         {
           "name": "Cutrone",
-          "probability": 49
+          "probability": 40
+        },
+        {
+          "name": "Colpani",
+          "probability": 5
+        },
+        {
+          "name": "Folorunsho",
+          "probability": 5
         },
         {
           "name": "Strajnar",
           "probability": 5
         },
         {
-          "name": "Bakoune",
+          "name": "Antov",
           "probability": 5
         },
         {
-          "name": "Carboni A.",
+          "name": "Bakoune",
           "probability": 5
         },
         {
@@ -1227,7 +1283,7 @@
           "probability": 5
         },
         {
-          "name": "Colpani",
+          "name": "Akinsanmiro",
           "probability": 5
         },
         {
@@ -1235,23 +1291,15 @@
           "probability": 5
         },
         {
-          "name": "Folorunsho",
-          "probability": 5
-        },
-        {
           "name": "Mout",
-          "probability": 5
-        },
-        {
-          "name": "Zeballos",
           "probability": 5
         }
       ]
     },
     "Napoli": {
-      "module": "3-5-2",
-      "opponent": "Milan",
-      "matchDate": "13/12/2026 20:45",
+      "module": "4-3-3",
+      "opponent": "Atalanta",
+      "matchDate": "20/12/2026 20:45",
       "starters": [
         {
           "name": "Milinkovic-Savic V.",
@@ -1262,27 +1310,11 @@
           "probability": 95
         },
         {
-          "name": "Beukema",
-          "probability": 95
-        },
-        {
           "name": "Rrahmani",
           "probability": 95
         },
         {
-          "name": "Favasuli",
-          "probability": 51
-        },
-        {
-          "name": "De Bruyne",
-          "probability": 51
-        },
-        {
-          "name": "Gilmour",
-          "probability": 51
-        },
-        {
-          "name": "Mctominay",
+          "name": "Badiashile",
           "probability": 95
         },
         {
@@ -1290,12 +1322,28 @@
           "probability": 51
         },
         {
-          "name": "Lang",
+          "name": "Lobotka",
+          "probability": 95
+        },
+        {
+          "name": "Gilmour",
+          "probability": 95
+        },
+        {
+          "name": "Mctominay",
+          "probability": 95
+        },
+        {
+          "name": "Politano",
           "probability": 95
         },
         {
           "name": "Hojlund",
           "probability": 95
+        },
+        {
+          "name": "Lang",
+          "probability": 55
         }
       ],
       "bench": [
@@ -1304,19 +1352,15 @@
           "probability": 49
         },
         {
-          "name": "Zambo Anguissa",
-          "probability": 49
-        },
-        {
-          "name": "Politano",
-          "probability": 49
+          "name": "Santos A.",
+          "probability": 45
         },
         {
           "name": "Contini",
           "probability": 5
         },
         {
-          "name": "Badiashile",
+          "name": "Favasuli",
           "probability": 5
         },
         {
@@ -1328,34 +1372,22 @@
           "probability": 5
         },
         {
-          "name": "Lobotka",
-          "probability": 5
-        },
-        {
-          "name": "Giovane",
-          "probability": 5
-        },
-        {
           "name": "Lucca",
-          "probability": 5
-        },
-        {
-          "name": "Santos A.",
           "probability": 5
         }
       ]
     },
     "Parma": {
       "module": "3-5-2",
-      "opponent": "Fiorentina",
-      "matchDate": "13/12/2026 18:00",
+      "opponent": "Sassuolo",
+      "matchDate": "19/12/2026 15:00",
       "starters": [
         {
           "name": "Daffara",
           "probability": 95
         },
         {
-          "name": "Diego Carlos",
+          "name": "Delprato",
           "probability": 95
         },
         {
@@ -1367,8 +1399,8 @@
           "probability": 95
         },
         {
-          "name": "Delprato",
-          "probability": 95
+          "name": "Almqvist",
+          "probability": 55
         },
         {
           "name": "Keita M.",
@@ -1376,37 +1408,41 @@
         },
         {
           "name": "Nicolussi Caviglia",
-          "probability": 55
+          "probability": 95
         },
         {
-          "name": "Ordonez C.",
-          "probability": 51
+          "name": "Bernabè",
+          "probability": 55
         },
         {
           "name": "Valeri",
           "probability": 95
         },
         {
-          "name": "Lontani",
-          "probability": 55
+          "name": "Frigan",
+          "probability": 51
         },
         {
           "name": "Elphege",
-          "probability": 55
+          "probability": 95
         }
       ],
       "bench": [
         {
-          "name": "Sierro",
+          "name": "Britschgi",
           "probability": 45
         },
         {
-          "name": "Tourè E.",
-          "probability": 45
-        },
-        {
-          "name": "Bernabè",
+          "name": "Romero D.",
           "probability": 49
+        },
+        {
+          "name": "Ordonez C.",
+          "probability": 45
+        },
+        {
+          "name": "Lontani",
+          "probability": 5
         },
         {
           "name": "Corvi",
@@ -1425,10 +1461,6 @@
           "probability": 5
         },
         {
-          "name": "Almqvist",
-          "probability": 5
-        },
-        {
           "name": "Cremaschi",
           "probability": 5
         },
@@ -1441,58 +1473,58 @@
           "probability": 5
         },
         {
-          "name": "Frigan",
+          "name": "Sierro",
           "probability": 5
         },
         {
-          "name": "Romero D.",
+          "name": "Tourè E.",
           "probability": 5
         }
       ]
     },
     "Roma": {
       "module": "3-4-2-1",
-      "opponent": "Lazio",
-      "matchDate": "13/12/2026 12:30",
+      "opponent": "Juventus",
+      "matchDate": "19/12/2026 20:45",
       "starters": [
         {
           "name": "Svilar",
           "probability": 95
         },
         {
-          "name": "Mancini",
-          "probability": 51
+          "name": "Balerdi",
+          "probability": 95
         },
         {
           "name": "Ndicka",
-          "probability": 51
+          "probability": 95
         },
         {
           "name": "Hermoso",
           "probability": 95
         },
         {
-          "name": "Molina N.",
-          "probability": 95
-        },
-        {
-          "name": "Konè M.",
-          "probability": 95
+          "name": "Ghilardi",
+          "probability": 60
         },
         {
           "name": "Cristante",
           "probability": 95
         },
         {
+          "name": "Konè M.",
+          "probability": 51
+        },
+        {
           "name": "Lulli",
           "probability": 95
         },
         {
-          "name": "Dybala",
-          "probability": 51
+          "name": "Soulè",
+          "probability": 95
         },
         {
-          "name": "Soulè",
+          "name": "Dybala",
           "probability": 51
         },
         {
@@ -1502,12 +1534,16 @@
       ],
       "bench": [
         {
-          "name": "Balerdi",
+          "name": "De Roon",
           "probability": 49
         },
         {
           "name": "Mora",
           "probability": 49
+        },
+        {
+          "name": "Rensch",
+          "probability": 40
         },
         {
           "name": "De Marzi",
@@ -1518,15 +1554,7 @@
           "probability": 5
         },
         {
-          "name": "Ghilardi",
-          "probability": 5
-        },
-        {
           "name": "Koulierakis",
-          "probability": 5
-        },
-        {
-          "name": "De Roon",
           "probability": 5
         },
         {
@@ -1541,15 +1569,15 @@
     },
     "Sassuolo": {
       "module": "4-3-3",
-      "opponent": "Lecce",
-      "matchDate": "12/12/2026 18:00",
+      "opponent": "Parma",
+      "matchDate": "19/12/2026 15:00",
       "starters": [
         {
           "name": "Muric",
           "probability": 95
         },
         {
-          "name": "Walukiewicz",
+          "name": "Van Der Brempt",
           "probability": 95
         },
         {
@@ -1561,8 +1589,8 @@
           "probability": 95
         },
         {
-          "name": "Doig",
-          "probability": 55
+          "name": "Obrador",
+          "probability": 51
         },
         {
           "name": "Thorstvedt",
@@ -1573,8 +1601,8 @@
           "probability": 95
         },
         {
-          "name": "Bakola",
-          "probability": 51
+          "name": "Sulemana I.",
+          "probability": 55
         },
         {
           "name": "Berardi",
@@ -1582,7 +1610,7 @@
         },
         {
           "name": "Esposito Se.",
-          "probability": 95
+          "probability": 55
         },
         {
           "name": "Laurientè",
@@ -1591,15 +1619,23 @@
       ],
       "bench": [
         {
-          "name": "Obrador",
-          "probability": 45
-        },
-        {
-          "name": "Sulemana I.",
+          "name": "Doig",
           "probability": 49
         },
         {
-          "name": "Van Der Brempt",
+          "name": "Bakola",
+          "probability": 45
+        },
+        {
+          "name": "Bowie",
+          "probability": 45
+        },
+        {
+          "name": "Walukiewicz",
+          "probability": 5
+        },
+        {
+          "name": "Satalino",
           "probability": 5
         },
         {
@@ -1608,18 +1644,6 @@
         },
         {
           "name": "Cinquegrano",
-          "probability": 5
-        },
-        {
-          "name": "Lipani",
-          "probability": 5
-        },
-        {
-          "name": "Satalino",
-          "probability": 5
-        },
-        {
-          "name": "Turati",
           "probability": 5
         },
         {
@@ -1635,6 +1659,10 @@
           "probability": 5
         },
         {
+          "name": "Lipani",
+          "probability": 5
+        },
+        {
           "name": "Volpato",
           "probability": 5
         },
@@ -1645,12 +1673,24 @@
       ]
     },
     "Torino": {
-      "module": "4-3-1-2",
-      "opponent": "Inter",
-      "matchDate": "13/12/2026 15:00",
+      "module": "3-5-2",
+      "opponent": "Cagliari",
+      "matchDate": "20/12/2026 15:00",
       "starters": [
         {
           "name": "Perri",
+          "probability": 55
+        },
+        {
+          "name": "Coco",
+          "probability": 95
+        },
+        {
+          "name": "Ismajli",
+          "probability": 95
+        },
+        {
+          "name": "Comert",
           "probability": 95
         },
         {
@@ -1658,19 +1698,7 @@
           "probability": 51
         },
         {
-          "name": "Coco",
-          "probability": 95
-        },
-        {
-          "name": "Comuzzo",
-          "probability": 95
-        },
-        {
-          "name": "Fortini",
-          "probability": 95
-        },
-        {
-          "name": "Casadei",
+          "name": "Braganca",
           "probability": 60
         },
         {
@@ -1678,11 +1706,11 @@
           "probability": 95
         },
         {
-          "name": "Gineitis",
-          "probability": 95
+          "name": "Casadei",
+          "probability": 55
         },
         {
-          "name": "Vlasic",
+          "name": "Gineitis",
           "probability": 95
         },
         {
@@ -1691,21 +1719,29 @@
         },
         {
           "name": "Simeone",
-          "probability": 95
+          "probability": 55
         }
       ],
       "bench": [
         {
-          "name": "Ismajli",
-          "probability": 49
-        },
-        {
-          "name": "Braganca",
-          "probability": 40
+          "name": "Zapata D.",
+          "probability": 45
         },
         {
           "name": "Mascardi",
-          "probability": 5
+          "probability": 45
+        },
+        {
+          "name": "Fitz-Jim",
+          "probability": 40
+        },
+        {
+          "name": "Fortini",
+          "probability": 49
+        },
+        {
+          "name": "Vlasic",
+          "probability": 45
         },
         {
           "name": "Siviero",
@@ -1716,15 +1752,7 @@
           "probability": 5
         },
         {
-          "name": "Comert",
-          "probability": 5
-        },
-        {
           "name": "Aboukhlal",
-          "probability": 5
-        },
-        {
-          "name": "Fitz-Jim",
           "probability": 5
         },
         {
@@ -1742,17 +1770,13 @@
         {
           "name": "Pellegri",
           "probability": 5
-        },
-        {
-          "name": "Zapata D.",
-          "probability": 5
         }
       ]
     },
     "Udinese": {
       "module": "3-4-2-1",
-      "opponent": "Frosinone",
-      "matchDate": "11/12/2026 20:45",
+      "opponent": "Genoa",
+      "matchDate": "20/12/2026 18:00",
       "starters": [
         {
           "name": "Okoye",
@@ -1763,8 +1787,8 @@
           "probability": 95
         },
         {
-          "name": "Kabasele",
-          "probability": 51
+          "name": "Alaba",
+          "probability": 95
         },
         {
           "name": "Solet",
@@ -1775,8 +1799,8 @@
           "probability": 95
         },
         {
-          "name": "Zarraga",
-          "probability": 55
+          "name": "Lovric",
+          "probability": 95
         },
         {
           "name": "Karlstrom",
@@ -1787,30 +1811,26 @@
           "probability": 95
         },
         {
-          "name": "Lovric",
-          "probability": 55
+          "name": "Zaniolo",
+          "probability": 95
         },
         {
           "name": "Ekkelenkamp",
           "probability": 95
         },
         {
-          "name": "Zaniolo",
-          "probability": 95
+          "name": "Bayo V.",
+          "probability": 51
         }
       ],
       "bench": [
         {
-          "name": "Alaba",
+          "name": "Piotrowski",
           "probability": 49
         },
         {
-          "name": "Bayo V.",
-          "probability": 45
-        },
-        {
-          "name": "Unai Gomez",
-          "probability": 45
+          "name": "Chakvetadze",
+          "probability": 5
         },
         {
           "name": "Mrozek",
@@ -1825,11 +1845,19 @@
           "probability": 5
         },
         {
-          "name": "Palma",
+          "name": "Bertola",
           "probability": 5
         },
         {
-          "name": "Chakvetadze",
+          "name": "Ebosse",
+          "probability": 5
+        },
+        {
+          "name": "Kabasele",
+          "probability": 5
+        },
+        {
+          "name": "Palma",
           "probability": 5
         },
         {
@@ -1839,13 +1867,21 @@
         {
           "name": "Miller L.",
           "probability": 5
+        },
+        {
+          "name": "Unai Gomez",
+          "probability": 5
+        },
+        {
+          "name": "Zarraga",
+          "probability": 5
         }
       ]
     },
     "Venezia": {
       "module": "3-5-2",
-      "opponent": "Cagliari",
-      "matchDate": "12/12/2026 15:00",
+      "opponent": "Monza",
+      "matchDate": "20/12/2026 15:00",
       "starters": [
         {
           "name": "Stankovic F.",
@@ -1856,8 +1892,8 @@
           "probability": 95
         },
         {
-          "name": "Moreno M.",
-          "probability": 60
+          "name": "Bella-Kotchap",
+          "probability": 51
         },
         {
           "name": "Juan Jesus",
@@ -1869,10 +1905,10 @@
         },
         {
           "name": "Perez K.",
-          "probability": 95
+          "probability": 55
         },
         {
-          "name": "Dagasso",
+          "name": "Sohm",
           "probability": 51
         },
         {
@@ -1880,8 +1916,8 @@
           "probability": 95
         },
         {
-          "name": "Haps",
-          "probability": 51
+          "name": "Mazzocchi",
+          "probability": 60
         },
         {
           "name": "Yeboah J.",
@@ -1894,23 +1930,27 @@
       ],
       "bench": [
         {
-          "name": "Basic",
+          "name": "Moreno M.",
           "probability": 49
         },
         {
-          "name": "Mazzocchi",
+          "name": "Dagasso",
           "probability": 49
-        },
-        {
-          "name": "Bella-Kotchap",
-          "probability": 40
         },
         {
           "name": "Adorante",
           "probability": 49
         },
         {
-          "name": "Grandi",
+          "name": "Basic",
+          "probability": 45
+        },
+        {
+          "name": "Haps",
+          "probability": 40
+        },
+        {
+          "name": "Lauberbach",
           "probability": 5
         },
         {
@@ -1919,10 +1959,6 @@
         },
         {
           "name": "Correia T.",
-          "probability": 5
-        },
-        {
-          "name": "Gomes",
           "probability": 5
         },
         {
@@ -1939,10 +1975,6 @@
         },
         {
           "name": "Helgason",
-          "probability": 5
-        },
-        {
-          "name": "Lauberbach",
           "probability": 5
         },
         {
